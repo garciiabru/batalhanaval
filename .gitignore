@@ -1,0 +1,20 @@
+# Arquivos compilados
+*.exe
+*.out
+*.o
+*.obj
+batalha_naval
+
+# Arquivos de IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de backup
+*.bak
+*.tmp
